@@ -1,0 +1,46 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+qlora_env/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+**/checkpoint-*/
+**/qlora/output/
+
+# Generated data and indexes
+*.index
+*.faiss
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
